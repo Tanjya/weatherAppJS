@@ -8,30 +8,30 @@
       "id": 803,
       "main": "Clouds",
       "description": "broken clouds",
-      "icon": "04n"
+      "icon": "04d"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 26.84,
-    "feels_like": 29.56,
-    "temp_min": 26.84,
-    "temp_max": 26.84,
-    "pressure": 1013,
-    "humidity": 82,
-    "sea_level": 1013,
-    "grnd_level": 1007
+    "temp": 28.84,
+    "feels_like": 32.56,
+    "temp_min": 28.84,
+    "temp_max": 28.84,
+    "pressure": 1015,
+    "humidity": 71,
+    "sea_level": 1015,
+    "grnd_level": 1009
   },
   "visibility": 10000,
   "wind": {
-    "speed": 2.93,
-    "deg": 35,
-    "gust": 7.41
+    "speed": 8.77,
+    "deg": 79,
+    "gust": 12.43
   },
   "clouds": {
-    "all": 68
+    "all": 66
   },
-  "dt": 1796409667,
+  "dt": 1796436844,
   "sys": {
     "type": 1,
     "id": 8152,
@@ -43,5 +43,5 @@
   "id": 1699805,
   "name": "Mexico",
   "cod": 200,
-  "_last_updated_utc": "2026-12-04T18:41:08.009Z"
+  "_last_updated_utc": "2026-12-05T02:14:04.164Z"
 }
