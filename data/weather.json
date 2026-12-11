@@ -8,40 +8,40 @@
       "id": 800,
       "main": "Clear",
       "description": "clear sky",
-      "icon": "01d"
+      "icon": "01n"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 27.84,
-    "feels_like": 30,
-    "temp_min": 27.84,
-    "temp_max": 27.84,
+    "temp": 25.84,
+    "feels_like": 26.67,
+    "temp_min": 25.84,
+    "temp_max": 25.84,
     "pressure": 1015,
-    "humidity": 67,
+    "humidity": 84,
     "sea_level": 1015,
     "grnd_level": 1009
   },
   "visibility": 10000,
   "wind": {
-    "speed": 4.71,
-    "deg": 69,
-    "gust": 7.99
+    "speed": 1.92,
+    "deg": 20,
+    "gust": 4.56
   },
   "clouds": {
-    "all": 2
+    "all": 6
   },
-  "dt": 1796950956,
+  "dt": 1797010565,
   "sys": {
     "type": 1,
     "id": 8152,
     "country": "PH",
-    "sunrise": 1796940762,
-    "sunset": 1796981269
+    "sunrise": 1797027195,
+    "sunset": 1797067690
   },
   "timezone": 28800,
   "id": 1699805,
   "name": "Mexico",
   "cod": 200,
-  "_last_updated_utc": "2026-12-11T01:02:37.194Z"
+  "_last_updated_utc": "2026-12-11T17:36:05.431Z"
 }
