@@ -5,43 +5,43 @@
   },
   "weather": [
     {
-      "id": 803,
+      "id": 802,
       "main": "Clouds",
-      "description": "broken clouds",
-      "icon": "04n"
+      "description": "scattered clouds",
+      "icon": "03n"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 28.84,
-    "feels_like": 32.92,
-    "temp_min": 28.84,
-    "temp_max": 28.84,
-    "pressure": 1015,
-    "humidity": 73,
-    "sea_level": 1015,
-    "grnd_level": 1009
+    "temp": 25.84,
+    "feels_like": 26.83,
+    "temp_min": 25.84,
+    "temp_max": 25.84,
+    "pressure": 1014,
+    "humidity": 90,
+    "sea_level": 1014,
+    "grnd_level": 1008
   },
   "visibility": 10000,
   "wind": {
-    "speed": 2.05,
-    "deg": 21,
-    "gust": 3.42
+    "speed": 2.08,
+    "deg": 11,
+    "gust": 2.57
   },
   "clouds": {
-    "all": 73
+    "all": 25
   },
-  "dt": 1798203652,
+  "dt": 1798227144,
   "sys": {
     "type": 1,
     "id": 8152,
     "country": "PH",
-    "sunrise": 1798150791,
-    "sunset": 1798191232
+    "sunrise": 1798237218,
+    "sunset": 1798277663
   },
   "timezone": 28800,
   "id": 1699805,
   "name": "Mexico",
   "cod": 200,
-  "_last_updated_utc": "2026-12-25T13:00:52.577Z"
+  "_last_updated_utc": "2026-12-25T19:32:24.763Z"
 }
